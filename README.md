@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Gabriel%20Jel%20Blessly%20Aipassa&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+<img src="assets/header.svg" width="100%" alt="Gabriel Jel Blessly Aipassa"/>
 
 <a href="https://www.linkedin.com/in/gabrieljelblessly">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&pause=1000&color=8AB4F8&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Gabriel+a.k.a+Bless!;Data+%26+AI+Enthusiast;Final+Year+Mathematics+Student;Turning+data+into+meaningful+insights" alt="Typing SVG" />
