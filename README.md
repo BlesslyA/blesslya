@@ -36,7 +36,7 @@ class AboutMe:
         self.major      = "Mathematics"
         self.university = "IPB University"
         self.status     = "Final Year Student"
-        self.interests  = ["Data Science", "Artificial Intelligence", "Data Visualization"]
+        self.interests  = ["Data Science", "Data Analytics", "Machine Learning"]
 
     def say_hi(self):
         print("Thanks for visiting y'all! 👋")
