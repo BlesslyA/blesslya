@@ -23,7 +23,7 @@
 - 👨‍🎓 I'm **Gabriel Jel Blessly Aipassa** — you can call me **Gabriel** or **Bless**
 - 🎓 **Final Year Mathematics Student** at [**IPB University**](https://www.ipb.ac.id/)
 - 🏫 School of Data Science, Mathematics, and Informatics
-- 📊 Passionate about **Data Science**, **Artificial Intelligence**, and **Data Visualization**
+- 📊 Passionate about **Data Science**, **Data Analytics**, and **Machine Learning**
 - 🤝 Open to collaboration — let's connect on [**LinkedIn**](https://www.linkedin.com/in/gabrieljelblessly)!
 
 <br clear="right"/>
