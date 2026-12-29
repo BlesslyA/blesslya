@@ -18,7 +18,7 @@
 <!-- ===================== ABOUT ===================== -->
 ## 👋 About Me
 
-<img align="right" width="320" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blesslya&layout=compact&theme=tokyonight&hide_border=true&card_width=320" />
+<img align="right" width="320" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=blesslya&layout=compact&theme=tokyonight&hide_border=true&card_width=320" />
 
 - 👨‍🎓 I'm **Gabriel Jel Blessly Aipassa** — you can call me **Gabriel** or **Bless**
 - 🎓 **Final Year Mathematics Student** at [**IPB University**](https://www.ipb.ac.id/)
@@ -109,7 +109,7 @@ class AboutMe:
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=blesslya&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github" />
+<img height="150" src="https://github-readme-stats-eight-theta.vercel.app/api?username=blesslya&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github" />
 <img height="150" src="https://streak-stats.demolab.com/?user=blesslya&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 
