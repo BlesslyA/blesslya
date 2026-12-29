@@ -42,6 +42,15 @@ class AboutMe:
         print("Thanks for visiting y'all! 👋")
 ```
 
+<!-- ===================== PROJECTS ===================== -->
+## 📌 Featured Projects
+
+| Project | Key Result | Tools |
+|---|---|---|
+| 🛒 [**E-Commerce Analysis Dashboard**](https://github.com/BlesslyA/ecommerce-analysis-dashboard-streamlit)<br/>[Live demo](https://ecommerce-dashboard-dicoding-gabriel.streamlit.app/) | Average review score falls from **4.29 to 2.25** when delivery is late (96K+ orders) | Python, pandas, Streamlit |
+| 🏬 [**Superstore Sales Analytics**](https://github.com/BlesslyA/superstore-data-analytics)<br/>[Live dashboard](https://datastudio.google.com/reporting/990d2cf9-ad53-46f0-8bd2-410997248f67/page/txn9F) | Analyzed **Rp34.7 billion** in sales (synthetic data) and built a profit model with **R² = 0.65** | Google Sheets, Looker Studio, Orange |
+| 🏦 [**Bank Customer Segmentation**](https://github.com/BlesslyA/customer-transaction-segmentation-classification) | Grouped transactions into **3 segments** (silhouette score 0.496) and trained classifiers to reproduce them | Python, scikit-learn |
+
 <!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Tech Stack
 
@@ -60,7 +69,6 @@ class AboutMe:
       <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
       <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
       <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZD0nTTggNmwtNiA2IDYgNk0xNiA2bDYgNi02IDZNMTQgNGwtNCAxNicgZmlsbD0nbm9uZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScyLjQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg%3D%3D&logoColor=white" />
-      <img src="https://img.shields.io/badge/Antigravity-1A73E8?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZD0nTTEyIDE3VjRNNi41IDkuNUwxMiA0bDUuNSA1LjVNNSAyMWgxNCcgZmlsbD0nbm9uZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScyLjQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg%3D%3D&logoColor=white" />
       <img src="https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white" />
       <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
     </td>
@@ -77,7 +85,6 @@ class AboutMe:
   <tr>
     <td align="center"><b>🔧 Version Control</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
     </td>
   </tr>
@@ -100,6 +107,9 @@ class AboutMe:
       <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZD0nTTQgM2gxNmEyIDIgMCAwIDEgMiAydjExYTIgMiAwIDAgMS0yIDJIMTBsLTUgNHYtNEg0YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yeicgZmlsbD0nbm9uZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScyLjInIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PSc4JyBjeT0nMTAuNScgcj0nMS41JyBmaWxsPSd3aGl0ZScvPjxjaXJjbGUgY3g9JzEyJyBjeT0nMTAuNScgcj0nMS41JyBmaWxsPSd3aGl0ZScvPjxjaXJjbGUgY3g9JzE2JyBjeT0nMTAuNScgcj0nMS41JyBmaWxsPSd3aGl0ZScvPjwvc3ZnPg%3D%3D&logoColor=white" />
       <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
       <img src="https://img.shields.io/badge/Copilot-7B61FF?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZD0nTTEyIDJhMTAgMTAgMCAxIDAgMCAyMCAxMCAxMCAwIDAgMCAwLTIweicgZmlsbD0nbm9uZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScyLjInLz48cGF0aCBkPSdNNyAxMy41YzEuMyAyIDMgMyA1IDNzMy43LTEgNS0zJyBmaWxsPSdub25lJyBzdHJva2U9J3doaXRlJyBzdHJva2Utd2lkdGg9JzIuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8%2BPGNpcmNsZSBjeD0nOC44JyBjeT0nOS41JyByPScxLjYnIGZpbGw9J3doaXRlJy8%2BPGNpcmNsZSBjeD0nMTUuMicgY3k9JzkuNScgcj0nMS42JyBmaWxsPSd3aGl0ZScvPjwvc3ZnPg%3D%3D&logoColor=white" />
+      <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white" />
+      <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZD0nTTQgNmw2IDYtNiA2TTEzIDE4aDcnIGZpbGw9J25vbmUnIHN0cm9rZT0nd2hpdGUnIHN0cm9rZS13aWR0aD0nMi42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48L3N2Zz4%3D&logoColor=white" />
+      <img src="https://img.shields.io/badge/Antigravity-1A73E8?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZD0nTTEyIDE3VjRNNi41IDkuNUwxMiA0bDUuNSA1LjVNNSAyMWgxNCcgZmlsbD0nbm9uZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScyLjQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg%3D%3D&logoColor=white" />
     </td>
   </tr>
 </table>
